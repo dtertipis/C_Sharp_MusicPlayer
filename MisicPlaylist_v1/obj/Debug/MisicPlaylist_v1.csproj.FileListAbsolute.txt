@@ -1,0 +1,76 @@
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe.config
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.pdb
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\Interop.WMPLib.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.AssemblyReference.cache
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\Interop.WMPLib.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.ResolveComReference.cache
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Form1.resources
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Properties.Resources.resources
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.GenerateResource.cache
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.CoreCompileInputs.cache
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.exe
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.pdb
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.xml
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.xml
+C:\Users\08ste\source\repos\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPla.6082E540.Up2Date
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe.config
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.pdb
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.xml
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.xml
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\Interop.WMPLib.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.AssemblyReference.cache
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\Interop.WMPLib.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.ResolveComReference.cache
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Form1.resources
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Properties.Resources.resources
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.GenerateResource.cache
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.CoreCompileInputs.cache
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.CopyComplete
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.exe
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.pdb
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.AddSongForm.resources
+C:\Users\elia1\Downloads\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.EditSongForm.resources
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.AssemblyReference.cache
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\Interop.WMPLib.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.ResolveComReference.cache
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.exe
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.pdb
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe.config
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.exe
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\MisicPlaylist_v1.pdb
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.xml
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\System.Data.SQLite.xml
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\Interop.WMPLib.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.AddSongForm.resources
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.EditSongForm.resources
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Form1.resources
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.Properties.Resources.resources
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.GenerateResource.cache
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.CoreCompileInputs.cache
+C:\Users\jimte\Downloads\MusicPlaylist_v1 (1)\MisicPlaylist_v1 (2)\MisicPlaylist_v1\MisicPlaylist_v1\obj\Debug\MisicPlaylist_v1.csproj.CopyComplete
